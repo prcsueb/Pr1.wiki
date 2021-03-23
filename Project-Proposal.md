@@ -1,0 +1,1 @@
+https://github.com/prcsueb/Pr1/wiki/Label-detection-from-images
